@@ -1,0 +1,10 @@
+com.example.socmed.shared-pngs-0 /Users/a2171/project/socmed-kmp/shared/build/generated/res/pngs/debug
+com.example.socmed.shared-updated_navigation_xml-1 /Users/a2171/project/socmed-kmp/shared/build/generated/updated_navigation_xml/debug
+com.example.socmed.shared-mergeDebugResources-2 /Users/a2171/project/socmed-kmp/shared/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.example.socmed.shared-mergeDebugResources-3 /Users/a2171/project/socmed-kmp/shared/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.example.socmed.shared-debug-4 /Users/a2171/project/socmed-kmp/shared/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.socmed.shared-debug-5 /Users/a2171/project/socmed-kmp/shared/build/intermediates/packaged_res/debug/packageDebugResources
+com.example.socmed.shared-androidDebug-6 /Users/a2171/project/socmed-kmp/shared/src/androidDebug/res
+com.example.socmed.shared-androidMain-7 /Users/a2171/project/socmed-kmp/shared/src/androidMain/res
+com.example.socmed.shared-debug-8 /Users/a2171/project/socmed-kmp/shared/src/debug/res
+com.example.socmed.shared-main-9 /Users/a2171/project/socmed-kmp/shared/src/main/res

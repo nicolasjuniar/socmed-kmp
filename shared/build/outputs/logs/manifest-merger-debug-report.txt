@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml:2:13-83
+INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml:2:13-83
+	package
+		INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml
+	xmlns:android
+		ADDED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml:2:23-81
+uses-sdk
+INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml reason: use-sdk injection requested
+INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml
+INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml
+	android:targetSdkVersion
+		INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml
+	android:minSdkVersion
+		INJECTED from /Users/a2171/project/socmed-kmp/shared/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest17965480345153344954.xml

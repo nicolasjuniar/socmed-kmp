@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.socmed.composeApp-mergeDebugResources-50:/values-v24/values-v24.xml",
+            "map": [
+                {
+                    "source": "/Users/a2171/.gradle/caches/9.3.1/transforms/c92ee6d8c1e4c129c8e6ba3833050b14/transformed/appcompat-1.7.0/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,212",
+                        "endColumns": "156,134",
+                        "endOffsets": "207,342"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+com.example.socmed.composeApp-pngs-0 /Users/a2171/project/socmed-kmp/composeApp/build/generated/res/pngs/debug
+com.example.socmed.composeApp-updated_navigation_xml-1 /Users/a2171/project/socmed-kmp/composeApp/build/generated/updated_navigation_xml/debug
+com.example.socmed.composeApp-packageDebugResources-2 /Users/a2171/project/socmed-kmp/composeApp/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.socmed.composeApp-packageDebugResources-3 /Users/a2171/project/socmed-kmp/composeApp/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.socmed.composeApp-debug-4 /Users/a2171/project/socmed-kmp/composeApp/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.socmed.composeApp-debug-5 /Users/a2171/project/socmed-kmp/composeApp/src/debug/res
+com.example.socmed.composeApp-main-6 /Users/a2171/project/socmed-kmp/composeApp/src/main/res
